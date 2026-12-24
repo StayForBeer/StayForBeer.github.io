@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Smokestack Tycoon – free on Google Play</title>
+<meta name="description" content="Start with one sawmill and build an industrial empire. Free idle factory game for Android.">
+<meta property="og:title" content="Smokestack Tycoon – free on Google Play"><meta property="og:description" content="Start with one sawmill and build an industrial empire.">
+<meta property="og:image" content="https://stayforbeer.github.io/smokestack/banner.jpg"><meta property="og:url" content="https://stayforbeer.github.io/smokestack/"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.png">
+<style>
+@font-face{font-family:R;font-weight:900;src:url(R900.ttf)}@font-face{font-family:R;font-weight:500;src:url(R500.ttf)}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;min-height:100svh;display:grid;place-items:center;padding:28px 20px;font:500 18px/1.5 R,system-ui,sans-serif;color:#fff;text-align:center}
+body{background:linear-gradient(rgba(8,52,39,.94),rgba(8,52,39,.74)),url(town.jpg) center/cover #0a3328}
+main{max-width:460px}img{width:128px;height:128px;border-radius:29px;box-shadow:0 12px 34px rgba(0,0,0,.4)}
+h1{font-weight:900;font-size:clamp(40px,12vw,60px);line-height:1;margin:24px 0 14px}h1 span{color:#ffc93d;display:block}p{margin:0 0 26px;color:#e4f3eb}
+a.b{display:block;background:#d6531f;color:#fff;font-weight:900;font-size:22px;text-decoration:none;padding:20px 24px;border-radius:22px;box-shadow:0 7px 0 #8f3511}a.b:active{transform:translateY(5px);box-shadow:0 2px 0 #8f3511}a.b:focus-visible{outline:4px solid #ffc93d;outline-offset:4px}
+small{display:block;margin-top:24px;font-size:15px;color:#bcd8ca}small a{color:inherit}
+</style></head><body><main>
+<img src="icon.png" alt="">
+<h1>Smokestack <span>Tycoon</span></h1>
+<p id="t">Start with one sawmill. Build an industrial empire.</p>
+<a class="b" id="g" href="https://play.google.com/store/apps/details?id=com.klauspawel.smokestacktycoon">Get it free on Google Play</a>
+<small>For Android phones and tablets · Giant Peak Games<br><a href="https://stayforbeer.github.io/smokestack-tycoon-site/privacy.html">Privacy policy</a></small>
+</main><script>
+// ?s=ig, tt, fb, yt, qr ... tells Google Play where the player came from (Play Console > user acquisition)
+var n={ig:'instagram',tt:'tiktok',fb:'facebook',yt:'youtube',qr:'qr'},s=(location.search.match(/[?&]s=([a-z]{1,12})/)||[])[1]||'link',a=document.getElementById('g');
+a.href+='&referrer='+encodeURIComponent('utm_source='+(n[s]||s)+'&utm_medium=social');
+if(/Android/i.test(navigator.userAgent))setTimeout(function(){location.href=a.href},700);
+</script></body></html>
