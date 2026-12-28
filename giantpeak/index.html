@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Giant Peak Games – our games for Android</title>
+<meta name="description" content="Free Android games by Giant Peak Games: Pocket Volcano, Thunder Rails, Smokestack Tycoon and more.">
+<meta property="og:title" content="Giant Peak Games"><meta property="og:description" content="Free games for Android phones and tablets."><meta property="og:image" content="https://stayforbeer.github.io/giantpeak/share.jpg"><meta property="og:url" content="https://stayforbeer.github.io/giantpeak/"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.png">
+<style>
+@font-face{font-family:P;font-weight:500;font-display:swap;src:url(p5.woff2)}@font-face{font-family:P;font-weight:700;font-display:swap;src:url(p7.woff2)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:#14284b;color:#e9f5ff;font:500 16px/1.45 P,system-ui,sans-serif;padding:36px 18px 44px}
+main{max-width:480px;margin:auto}
+.logo{display:block;width:176px;height:auto;margin:0 auto 12px}
+h1{font-size:16px;font-weight:500;text-align:center;margin:0 0 28px;color:#c9e0f4}
+h2{font-size:15px;font-weight:700;margin:30px 0 12px;color:#c9e0f4}
+.g{display:grid;grid-template-columns:76px 1fr;gap:4px 16px;align-items:center;background:#1e3862;border-radius:22px;padding:14px;margin:0 0 12px;color:inherit;text-decoration:none}
+.g img{width:76px;height:76px;border-radius:17px;display:block}
+.g b{display:block;font-size:19px;line-height:1.2}
+.g span{display:block;font-size:14px;line-height:1.35;color:#c9e0f4;margin-top:3px}
+.g i{grid-column:1/-1;margin-top:10px;background:#ff6b4a;color:#14121c;font-style:normal;font-weight:700;text-align:center;border-radius:14px;padding:13px}
+a.g:hover i{background:#ff8063}a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+footer{text-align:center;font-size:14px;margin-top:34px;color:#c9e0f4}footer a{color:#fff}
+</style></head><body><main>
+<img class="logo" src="logo.png" alt="Giant Peak Games" width="352" height="386">
+<h1>Free games for Android</h1>
+<div id="out"></div><div id="soon"></div>
+<footer>Bugs, ideas, hello:<br><a href="mailto:giantpeakgames@gmail.com">giantpeakgames@gmail.com</a></footer>
+</main><script>
+// Games in the order they are shown. live: 1 = public on Google Play, 0 = coming soon.
+var GAMES=[
+{id:'pocketvolcano',live:1,name:'Pocket Volcano',img:'pocket-volcano.jpg',text:'You are the volcano. Turn lava into land and grow cities.'},
+{id:'thunderrails',live:1,name:'Thunder Rails',img:'thunder-rails.jpg',text:'Outrun the storm, pick the right track, dodge bandits.'},
+{id:'smokestacktycoon',live:1,name:'Smokestack Tycoon',img:'smokestack-tycoon.jpg',text:'Start with one sawmill, build an industrial empire.'},
+{id:'conveyorcrush',live:1,name:'Conveyor Crush',img:'conveyor-crush.jpg',text:'Match colors, shoot blocks and crush 3D sculptures.'},
+{id:'ghostcheckin',live:0,name:'Ghost Check-In',img:'ghost-check-in.jpg',text:'Rebuild a haunted hotel and find a room for every ghost.'}];
+// ?s=ig, tt, fb, yt tells Google Play where the player came from
+var n={ig:'instagram',tt:'tiktok',fb:'facebook',yt:'youtube'},s=(location.search.match(/[?&]s=([a-z]{1,12})/)||[])[1]||'link';
+var ref='&referrer='+encodeURIComponent('utm_source='+(n[s]||s)+'&utm_medium=social&utm_campaign=bio');
+function card(g){var a=g.live?'<a class="g" href="https://play.google.com/store/apps/details?id=com.klauspawel.'+g.id+ref+'">':'<div class="g">';
+return a+'<img src="'+g.img+'" alt="" width="76" height="76"><div><b>'+g.name+'</b><span>'+g.text+'</span></div>'+(g.live?'<i>Get it free on Google Play</i></a>':'</div>')}
+var L=GAMES.filter(function(g){return g.live}),S=GAMES.filter(function(g){return!g.live});
+document.getElementById('out').innerHTML=L.map(card).join('');
+if(S.length)document.getElementById('soon').innerHTML='<h2>Coming soon</h2>'+S.map(card).join('');
+</script><noscript><p>Our games: <a style="color:#fff" href="https://play.google.com/store/apps/details?id=com.klauspawel.pocketvolcano">Pocket Volcano</a>, <a style="color:#fff" href="https://play.google.com/store/apps/details?id=com.klauspawel.conveyorcrush">Conveyor Crush</a>, <a style="color:#fff" href="https://play.google.com/store/apps/details?id=com.klauspawel.thunderrails">Thunder Rails</a>, <a style="color:#fff" href="https://play.google.com/store/apps/details?id=com.klauspawel.smokestacktycoon">Smokestack Tycoon</a></p></noscript></body></html>
